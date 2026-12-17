@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-17 12:24:09",
+  "last_update": "2026-12-17 21:49:00",
   "sites": [
     {
       "name": "Algorel",
@@ -7,8 +7,8 @@
       "status": "online",
       "http_code": 200,
       "screenshot": "screenshots/algorel.png",
-      "render_time_ms": 2647,
-      "last_check": "2026-12-17 12:23:41"
+      "render_time_ms": 1574,
+      "last_check": "2026-12-17 21:48:10"
     },
     {
       "name": "Au Fil Du Bain",
@@ -16,8 +16,8 @@
       "status": "online",
       "http_code": 403,
       "screenshot": "screenshots/au-fil-du-bain.png",
-      "render_time_ms": 449,
-      "last_check": "2026-12-17 12:23:45"
+      "render_time_ms": 360,
+      "last_check": "2026-12-17 21:48:12"
     },
     {
       "name": "Bleu Rouge",
@@ -25,8 +25,8 @@
       "status": "online",
       "http_code": 200,
       "screenshot": "screenshots/bleu-rouge.png",
-      "render_time_ms": 9856,
-      "last_check": "2026-12-17 12:23:47"
+      "render_time_ms": 6452,
+      "last_check": "2026-12-17 21:48:13"
     },
     {
       "name": "IIS Commande de Cable",
@@ -34,8 +34,8 @@
       "status": "online",
       "http_code": 200,
       "screenshot": "screenshots/iis-commande-de-cable.png",
-      "render_time_ms": 1036,
-      "last_check": "2026-12-17 12:23:58"
+      "render_time_ms": 615,
+      "last_check": "2026-12-17 21:48:20"
     },
     {
       "name": "PROD Génie Climatique Connect 26 | 27",
@@ -43,17 +43,17 @@
       "status": "online",
       "http_code": 200,
       "screenshot": "screenshots/prod-genie-climatique-connect-26-27.png",
-      "render_time_ms": 3319,
-      "last_check": "2026-12-17 12:24:00"
+      "render_time_ms": 2724,
+      "last_check": "2026-12-17 21:48:21"
     },
     {
       "name": "PREPROD Génie Climatique Connect 26 | 27",
       "url": "https://preprod-genie-climatique-connect-26-27.algorel.fr/algorel/",
-      "status": "online",
-      "http_code": 200,
+      "status": "down",
+      "http_code": null,
       "screenshot": "screenshots/preprod-genie-climatique-connect-26-27.png",
-      "render_time_ms": 3145,
-      "last_check": "2026-12-17 12:24:04"
+      "render_time_ms": null,
+      "last_check": "2026-12-17 21:48:25"
     }
   ]
 }
