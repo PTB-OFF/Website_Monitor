@@ -1,5 +1,5 @@
 {
-  "last_update": "2026-12-24 22:30:16",
+  "last_update": "2026-12-25 04:42:18",
   "sites": [
     {
       "name": "Algorel",
@@ -7,8 +7,8 @@
       "status": "online",
       "http_code": 200,
       "screenshot": "screenshots/algorel.png",
-      "render_time_ms": 2116,
-      "last_check": "2026-12-24 22:29:47"
+      "render_time_ms": 2431,
+      "last_check": "2026-12-25 04:41:44"
     },
     {
       "name": "Au Fil Du Bain",
@@ -16,8 +16,8 @@
       "status": "online",
       "http_code": 200,
       "screenshot": "screenshots/au-fil-du-bain.png",
-      "render_time_ms": 5619,
-      "last_check": "2026-12-24 22:29:50"
+      "render_time_ms": 6882,
+      "last_check": "2026-12-25 04:41:47"
     },
     {
       "name": "Bleu Rouge",
@@ -25,8 +25,8 @@
       "status": "online",
       "http_code": 200,
       "screenshot": "screenshots/bleu-rouge.png",
-      "render_time_ms": 8755,
-      "last_check": "2026-12-24 22:29:57"
+      "render_time_ms": 10521,
+      "last_check": "2026-12-25 04:41:56"
     },
     {
       "name": "IIS Commande de Cable",
@@ -34,8 +34,8 @@
       "status": "online",
       "http_code": 200,
       "screenshot": "screenshots/iis-commande-de-cable.png",
-      "render_time_ms": 878,
-      "last_check": "2026-12-24 22:30:07"
+      "render_time_ms": 1067,
+      "last_check": "2026-12-25 04:42:07"
     },
     {
       "name": "PROD Génie Climatique Connect 26 | 27",
@@ -43,8 +43,8 @@
       "status": "online",
       "http_code": 200,
       "screenshot": "screenshots/prod-genie-climatique-connect-26-27.png",
-      "render_time_ms": 2502,
-      "last_check": "2026-12-24 22:30:08"
+      "render_time_ms": 2744,
+      "last_check": "2026-12-25 04:42:10"
     },
     {
       "name": "PREPROD Génie Climatique Connect 26 | 27",
@@ -52,8 +52,8 @@
       "status": "online",
       "http_code": 200,
       "screenshot": "screenshots/preprod-genie-climatique-connect-26-27.png",
-      "render_time_ms": 2928,
-      "last_check": "2026-12-24 22:30:12"
+      "render_time_ms": 2746,
+      "last_check": "2026-12-25 04:42:14"
     }
   ]
 }
