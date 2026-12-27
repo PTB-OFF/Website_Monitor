@@ -1,32 +1,32 @@
 {
-  "last_update": "2026-12-27 04:24:03",
+  "last_update": "2026-12-27 12:43:51",
   "sites": [
     {
       "name": "Algorel",
       "url": "https://www.algorel.fr",
-      "status": "online",
-      "http_code": 200,
+      "status": "down",
+      "http_code": null,
       "screenshot": "screenshots/algorel.png",
-      "render_time_ms": 1575,
-      "last_check": "2026-12-27 04:23:38"
+      "render_time_ms": null,
+      "last_check": "2026-12-27 12:41:14"
     },
     {
       "name": "Au Fil Du Bain",
       "url": "https://www.aufildubain.fr",
-      "status": "online",
-      "http_code": 200,
+      "status": "down",
+      "http_code": null,
       "screenshot": "screenshots/au-fil-du-bain.png",
-      "render_time_ms": 4619,
-      "last_check": "2026-12-27 04:23:41"
+      "render_time_ms": null,
+      "last_check": "2026-12-27 12:41:49"
     },
     {
       "name": "Bleu Rouge",
       "url": "https://www.bleurouge.fr/",
-      "status": "online",
-      "http_code": 200,
+      "status": "down",
+      "http_code": null,
       "screenshot": "screenshots/bleu-rouge.png",
-      "render_time_ms": 7042,
-      "last_check": "2026-12-27 04:23:47"
+      "render_time_ms": null,
+      "last_check": "2026-12-27 12:42:27"
     },
     {
       "name": "IIS Commande de Cable",
@@ -34,17 +34,17 @@
       "status": "online",
       "http_code": 200,
       "screenshot": "screenshots/iis-commande-de-cable.png",
-      "render_time_ms": 629,
-      "last_check": "2026-12-27 04:23:55"
+      "render_time_ms": 1129,
+      "last_check": "2026-12-27 12:43:03"
     },
     {
       "name": "PROD Génie Climatique Connect 26 | 27",
       "url": "https://genie-climatique-connect-26-27.algorel.fr/algorel/",
-      "status": "online",
-      "http_code": 200,
+      "status": "down",
+      "http_code": null,
       "screenshot": "screenshots/prod-genie-climatique-connect-26-27.png",
-      "render_time_ms": 2652,
-      "last_check": "2026-12-27 04:23:56"
+      "render_time_ms": null,
+      "last_check": "2026-12-27 12:43:06"
     },
     {
       "name": "PREPROD Génie Climatique Connect 26 | 27",
@@ -52,8 +52,8 @@
       "status": "online",
       "http_code": 200,
       "screenshot": "screenshots/preprod-genie-climatique-connect-26-27.png",
-      "render_time_ms": 2683,
-      "last_check": "2026-12-27 04:23:59"
+      "render_time_ms": 2896,
+      "last_check": "2026-12-27 12:43:47"
     }
   ]
 }
