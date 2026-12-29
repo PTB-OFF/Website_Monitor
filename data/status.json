@@ -1,14 +1,14 @@
 {
-  "last_update": "2026-12-28 15:39:43",
+  "last_update": "2026-12-29 01:32:41",
   "sites": [
     {
       "name": "Algorel",
       "url": "https://www.algorel.fr",
-      "status": "online",
-      "http_code": 200,
+      "status": "down",
+      "http_code": null,
       "screenshot": "screenshots/algorel.png",
       "render_time_ms": null,
-      "last_check": "2026-12-28 15:37:15"
+      "last_check": "2026-12-29 01:30:14"
     },
     {
       "name": "Au Fil Du Bain",
@@ -17,7 +17,7 @@
       "http_code": null,
       "screenshot": "screenshots/au-fil-du-bain.png",
       "render_time_ms": null,
-      "last_check": "2026-12-28 15:37:49"
+      "last_check": "2026-12-29 01:30:49"
     },
     {
       "name": "Bleu Rouge",
@@ -26,7 +26,7 @@
       "http_code": null,
       "screenshot": "screenshots/bleu-rouge.png",
       "render_time_ms": null,
-      "last_check": "2026-12-28 15:38:25"
+      "last_check": "2026-12-29 01:31:25"
     },
     {
       "name": "IIS Commande de Cable",
@@ -34,8 +34,8 @@
       "status": "online",
       "http_code": 200,
       "screenshot": "screenshots/iis-commande-de-cable.png",
-      "render_time_ms": 1101,
-      "last_check": "2026-12-28 15:39:00"
+      "render_time_ms": 1266,
+      "last_check": "2026-12-29 01:32:00"
     },
     {
       "name": "PROD Génie Climatique Connect 26 | 27",
@@ -43,8 +43,8 @@
       "status": "down",
       "http_code": null,
       "screenshot": "screenshots/prod-genie-climatique-connect-26-27.png",
-      "render_time_ms": null,
-      "last_check": "2026-12-28 15:39:02"
+      "render_time_ms": 19559,
+      "last_check": "2026-12-29 01:32:02"
     },
     {
       "name": "PREPROD Génie Climatique Connect 26 | 27",
@@ -52,8 +52,8 @@
       "status": "online",
       "http_code": 200,
       "screenshot": "screenshots/preprod-genie-climatique-connect-26-27.png",
-      "render_time_ms": 3893,
-      "last_check": "2026-12-28 15:39:38"
+      "render_time_ms": 2843,
+      "last_check": "2026-12-29 01:32:37"
     }
   ]
 }
